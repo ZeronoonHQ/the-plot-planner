@@ -1,0 +1,20 @@
+node_modules
+dist
+build
+coverage
+*.log
+
+# Environment (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+.idea
+.vscode
+
+# Signing material
+*.pem
+*.p12
+*.key
